@@ -1,0 +1,195 @@
+*
+{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family:sans-serif;
+
+}
+
+body
+{
+    background-color:rgb(255, 244, 231);
+    /* color: rgb(255, 246, 246);
+    background-image:url(C:\Users\Prash\Downloads\bgimage.jpg); */
+    
+}
+
+.container
+{
+  width: 100px;
+  margin: 0 auto;
+}
+
+.navbar
+{
+    background-color: orangered;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    border-bottom: 2px solid rgb(176, 70, 4);
+    height: 60px;
+    padding:0 10%;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+
+    
+}
+
+.logo
+{
+  font-size: 28px;
+  font-weight: bold;
+  color:rgb(255, 248, 245) ;
+  font-family: 'Times New Roman', Times, serif;
+
+}
+
+ .navbar ul
+ {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+ }
+
+
+ .navbar ul li
+{
+   padding: 10px 20px;
+   position: relative;
+  /*  text-transform: uppercase;
+   font-size: 14px; */
+	
+} 
+
+.navbar ul li a
+{
+    text-decoration: none;
+    color:rgb(255, 248, 245);
+    font-size: 18px;
+    font-size: 15px;
+}
+
+.navbar ul li a:hover
+{
+    color: yellowgreen;
+}
+
+.sub-menu
+{
+    display: none;
+}
+
+.navbar ul li:hover .sub-menu
+{
+    display: block;
+    position: absolute;
+    left: 0;
+    top: 100%;
+    background-color:orangered ;
+}
+
+.navbar ul li:hover .sub-menu ul
+{
+    display: block;
+    margin: 10px;
+
+
+}
+
+ .navbar ul li:hover .sub-menu ul li
+{
+    width: 150px;
+    padding: 10px;
+
+
+}
+
+.badge {
+  position: absolute;
+  top: 78px;
+  right: 68px;
+  background-color: orange;
+  color: #ffffff;
+  padding: 14px 18px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+ .heading-text
+{
+    width: 100%;
+    height: auto;
+    padding: 40px;
+    margin-top: 140px;
+}
+
+ .heading-text h1
+ {
+   font-size: 38px;
+   color: orangered;
+ }
+
+ .heading-text p
+ {
+    font-size: 14px;
+    width: 780px;
+   color: black;
+   margin-top: 20px;
+ }
+
+
+ .button
+{
+    padding: 16px 32px;
+    background-color: #ffffed;
+    color: orangered;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    position: absolute;
+    margin-top:48px;
+    left:40px;
+ 
+}
+
+.button:hover {
+    padding: 16px 32px;
+    background-color: orangered;
+    color: white;
+    font-weight: bold;
+    border-color: #631700;
+    border-radius: 20px;
+
+}
+
+
+
+.buttonl
+{
+    padding: 16px 32px;
+    background-color: #ffffed;
+    color: orangered;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    position: absolute;
+    margin-top:48px;
+     left:228px;
+    cursor: pointer;
+}
+
+.buttonl:hover {
+    padding: 16px 32px;
+    background-color: orangered;
+    color: white;
+    font-weight: bold;
+    border-color: #631700;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+
